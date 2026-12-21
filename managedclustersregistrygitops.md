@@ -20,8 +20,7 @@ This guide focuses on administrators managing **non-OpenShift Kubernetes cluster
 | **OpenShift** | Use a mirrored operator catalog and cluster image-mirror rules for the operator and its operands. | Rewriting add-on image values does not replace the standard OpenShift disconnected installation path. |
 | **Argo CD agent on OpenShift** | Use native image-mirror rules, or use the add-on registry mapping for the agent image. | The agent image is an exception: ACM can rewrite it on OpenShift too. Pick one strategy and verify the resulting image reference. |
 
-> **Release scope:** ACM 5.0 introduced GitOps add-on integration with `ManagedClusterImageRegistry` (see the **ACM 5.0 announcement**). Controller behavior in this guide is checked against **upstream revision `a42bd33`** (`stolostron/multicloud-integrations`). Before applying these examples, check the **ACM GitOps documentation** for your installed versions—these snippets have not been validated against a live cluster for this article.
-
+> **Release scope:** ACM 5.0 introduced GitOps add-on integration with `ManagedClusterImageRegistry` (see the **ACM 5.0 announcement**). 
 ---
 
 ## Prerequisites
